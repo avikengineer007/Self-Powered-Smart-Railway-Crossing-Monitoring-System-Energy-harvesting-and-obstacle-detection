@@ -1,0 +1,2 @@
+# Self-Powered-Smart-Railway-Crossing-Monitoring-System-Energy-harvesting-and-obstacle-detection
+Self-powered smart railway crossing research prototype using ESP32, mmWave radar &amp; ToF/ultrasonic sensor fusion for obstacle detection. Features solar + piezo energy harvesting, deep-sleep duty cycling, fail-safe UNSAFE/UNKNOWN states, LoRa alerts, and a Python dashboard. (Tabletop prototype only; not safety-certified.)
